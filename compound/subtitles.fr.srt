@@ -1,0 +1,44 @@
+1
+00:00:02,000 --> 00:00:05,000
+Dans cet exemple, des frais
+s’appliquent sous 70 %.
+
+2
+00:00:05,000 --> 00:00:08,000
+Conserver le vecteur,
+le passage et sa source.
+
+3
+00:00:08,000 --> 00:00:11,000
+Et si je rends la voiture
+à 50 % de charge ?
+
+4
+00:00:11,000 --> 00:00:14,000
+Encoder la question dans
+le même espace vectoriel.
+
+5
+00:00:14,000 --> 00:00:17,000
+Retrouver les passages
+de sens proche.
+
+6
+00:00:17,000 --> 00:00:20,000
+Le passage le plus proche
+porte sur les frais de recharge.
+
+7
+00:00:20,000 --> 00:00:23,000
+Donner au modèle la question
+et le passage retrouvé.
+
+8
+00:00:23,000 --> 00:00:26,000
+Oui. 50 % est inférieur à 70 %.
+Source : § 4.2.
+
+9
+00:00:26,000 --> 00:00:29,000
+Réutiliser l’index
+pour la prochaine question.
